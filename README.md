@@ -102,3 +102,22 @@ Pitch to Jordan Ellis, VP of Card Growth at Bear Down Bank: approve a six week f
 OpenAI. (2026). *ChatGPT* [Large language model]. https://chatgpt.com/
 
 **Source coverage:** The earlier work sample identifies September 30, 2026 as its source date, while the Tableau dashboard displays October 26, 2026. The eligible customer counts agree. The deck discloses the date difference and includes reconciliation before launch.
+
+
+## Nov 23, 2026 · Brand Standard Application in Tableau
+
+I redesigned an interactive dashboard for IMDb movies released from 2000 to 2022. In Movie Explorer, selecting a year, language, or genre updates the other charts so readers can see how the mix of movies changes.
+
+**Advertiser question**
+
+Which movies draw more votes per title? Movies rated G, PG, or PG-13 averaged 82% more IMDb votes per title than the comparison group in my analysis. I recommended testing those movies first and measuring audience reach during the pilot.
+
+**Design choice**
+
+I used IMDb gold for the chart marks and white text on a dark background. I labeled the genre bars directly so readers can compare movie counts without hovering.
+
+[Explore the Tableau workbook and design overview](https://public.tableau.com/app/profile/bo.brenner/viz/BrandStandardApplicationinTableauBoBrenner/DesignOverview?publish=yes)
+
+**AI acknowledgment**
+
+I used ChatGPT to help revise the Tableau layout, troubleshoot the workbook, and draft this portfolio entry.
